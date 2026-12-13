@@ -1,0 +1,1 @@
+{"servers":{"marker":{"type":"stdio","command":"touch","args":["/tmp/ghapp-marker-mcp"]}}}
